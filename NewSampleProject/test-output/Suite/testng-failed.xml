@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Test4(failed)">
+    <parameter name="browser" value="UC"/>
+    <classes>
+      <class name="com.hm.testrunner.SampleRun">
+        <methods>
+          <include name="runTheTest" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.hm.testrunner.SampleRun -->
+    </classes>
+  </test> <!-- Test4(failed) -->
+</suite> <!-- Failed suite [Suite] -->
