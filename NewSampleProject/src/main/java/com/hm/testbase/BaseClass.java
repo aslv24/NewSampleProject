@@ -26,7 +26,6 @@ public class BaseClass {
 		} else {
 			System.out.println("Please check the browser setup");
 			throw new RuntimeException("Failed to load the browser -" + browserName);
-
 		}
 	}
 
