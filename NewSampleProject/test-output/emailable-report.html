@@ -9,27 +9,23 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="7">Suite</th></tr>
-<tr><td><a href="#t0">Test4</a></td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">83</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t1">Test3</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">9,130</td><td></td><td></td></tr>
-<tr><td><a href="#t2">Test1</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">13,506</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t3">Test2</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">16,811</td><td></td><td></td></tr>
-<tr><th>Total</th><th class="num">3</th><th class="num">0</th><th class="num attn">1</th><th class="num">39,530</th><th colspan="2"></th></tr>
+<tr><td><a href="#t0">Test1</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">13,249</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Test3</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">13,830</td><td></td><td></td></tr>
+<tr><td><a href="#t2">Test2</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">21,868</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">9</th><th class="num">0</th><th class="num">0</th><th class="num">48,947</th><th colspan="2"></th></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test4 &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.hm.testrunner.SampleRun</td><td><a href="#m0">runTheTest</a></td><td rowspan="1">1779177979795</td><td rowspan="1">27</td></tr></tbody>
-<tbody id="t1"><tr><th colspan="4">Test3 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.hm.testrunner.SampleRun</td><td><a href="#m1">runTheTest</a></td><td rowspan="1">1779177979795</td><td rowspan="1">9094</td></tr></tbody>
-<tbody id="t2"><tr><th colspan="4">Test1 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.hm.testrunner.SampleRun</td><td><a href="#m2">runTheTest</a></td><td rowspan="1">1779177979794</td><td rowspan="1">13460</td></tr></tbody>
-<tbody id="t3"><tr><th colspan="4">Test2 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.hm.testrunner.SampleRun</td><td><a href="#m3">runTheTest</a></td><td rowspan="1">1779177979794</td><td rowspan="1">16765</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test1 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.hm.testrunner.SampleRun</td><td><a href="#m0">getPageCurrenturl</a></td><td rowspan="1">1779274033960</td><td rowspan="1">22</td></tr><tr class="passedeven"><td><a href="#m1">getPageTitle</a></td><td rowspan="1">1779274033844</td><td rowspan="1">106</td></tr><tr class="passedeven"><td><a href="#m2">verifyLogin</a></td><td rowspan="1">1779274033984</td><td rowspan="1">1893</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Test3 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.hm.testrunner.SampleRun</td><td><a href="#m3">getPageCurrenturl</a></td><td rowspan="1">1779274033978</td><td rowspan="1">31</td></tr><tr class="passedeven"><td><a href="#m4">getPageTitle</a></td><td rowspan="1">1779274033934</td><td rowspan="1">42</td></tr><tr class="passedeven"><td><a href="#m5">verifyLogin</a></td><td rowspan="1">1779274034011</td><td rowspan="1">2437</td></tr></tbody>
+<tbody id="t2"><tr><th colspan="4">Test2 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.hm.testrunner.SampleRun</td><td><a href="#m6">getPageCurrenturl</a></td><td rowspan="1">1779274042516</td><td rowspan="1">134</td></tr><tr class="passedeven"><td><a href="#m7">getPageTitle</a></td><td rowspan="1">1779274042380</td><td rowspan="1">133</td></tr><tr class="passedeven"><td><a href="#m8">verifyLogin</a></td><td rowspan="1">1779274042652</td><td rowspan="1">1843</td></tr></tbody>
 </table>
-<h2>Test4</h2><h3 id="m0">com.hm.testrunner.SampleRun#runTheTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>UC</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.RuntimeException: Failed to load the browser -UC
-	at com.hm.testbase.BaseClass.setDriver(BaseClass.java:28)
-	at com.hm.testrunner.SampleRun.runTheTest(SampleRun.java:21)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 14 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Test3</h2><h3 id="m1">com.hm.testrunner.SampleRun#runTheTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>edge</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Test1</h2><h3 id="m2">com.hm.testrunner.SampleRun#runTheTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>chrome</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Test2</h2><h3 id="m3">com.hm.testrunner.SampleRun#runTheTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>firefox</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test1</h2><h3 id="m0">com.hm.testrunner.SampleRun#getPageCurrenturl</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.hm.testrunner.SampleRun#getPageTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.hm.testrunner.SampleRun#verifyLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test3</h2><h3 id="m3">com.hm.testrunner.SampleRun#getPageCurrenturl</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.hm.testrunner.SampleRun#getPageTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.hm.testrunner.SampleRun#verifyLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test2</h2><h3 id="m6">com.hm.testrunner.SampleRun#getPageCurrenturl</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.hm.testrunner.SampleRun#getPageTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.hm.testrunner.SampleRun#verifyLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
